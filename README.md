@@ -1,6 +1,6 @@
 # StoryCast
 
-StoryCast is an accessible microsite for audio and video storytelling. It’s built with semantic HTML, Sass, and no frameworks—just vanilla CSS and a bit of JS if needed. The site is designed so everyone can use it: captions and transcripts are provided, keyboard navigation works, and contrast and focus states meet WCAG 2.1 AA.
+StoryCast is an accessible microsite for audio and video storytelling. It’s built with semantic HTML, Sass, and no frameworks just vanilla CSS and a bit of JS if needed. The site is designed so everyone can use it: captions and transcripts are provided, keyboard navigation works, and contrast and focus states meet WCAG 2.1 AA.
 
 ---
 
