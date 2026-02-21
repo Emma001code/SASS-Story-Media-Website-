@@ -1,0 +1,892 @@
+WEBVTT
+
+00:00:03.000 --> 00:00:04.500
+Let's take a moment
+00:00:05.000 --> 00:00:09.000
+and reflect back upon our lives when we were 20 years old.
+00:00:10.000 --> 00:00:11.000
+Think about where you were
+00:00:12.000 --> 00:00:14.000
+and the opportunities for work and career
+00:00:15.000 --> 00:00:16.000
+that lay in front of you.
+00:00:17.000 --> 00:00:19.000
+I'm curious, tell me,
+00:00:20.000 --> 00:00:21.000
+how many of you had a pretty good idea
+00:00:22.000 --> 00:00:24.000
+of what you wanted to do for your career?
+00:00:25.000 --> 00:00:27.000
+OK, not too many.
+00:00:28.000 --> 00:00:31.000
+How many were overwhelmed by all the options?
+00:00:32.000 --> 00:00:33.000
+OK, I know I felt the same.
+00:00:34.000 --> 00:00:35.000
+Well buckle up.
+00:00:36.000 --> 00:00:39.000
+It's only going to get more overwhelming.
+00:00:40.000 --> 00:00:40.200
+When I was 20 years old,
+00:00:41.000 --> 00:00:43.000
+I was graduating from Stanford University
+00:00:44.000 --> 00:00:46.000
+with a degree in pure mathematics.
+00:00:47.000 --> 00:00:50.000
+Nobody had sat me down to tell me that my pure math major
+00:00:51.000 --> 00:00:53.000
+wasn't going to be the most desirable qualification
+00:00:54.000 --> 00:00:55.000
+for prospective employers.
+00:00:56.000 --> 00:00:58.000
+And I probably wouldn't have listened if they did.
+00:00:59.000 --> 00:01:04.000
+So I went off along my default path,
+00:01:05.000 --> 00:01:05.200
+a math PhD program at UCLA,
+00:01:05.200 --> 00:01:09.000
+buying at least one more year to figure out my career.
+00:01:10.000 --> 00:01:12.000
+Now my first month in graduate school,
+00:01:13.000 --> 00:01:14.000
+Lehman Brothers went under.
+00:01:15.000 --> 00:01:17.000
+The start of the global financial crisis.
+00:01:18.000 --> 00:01:22.000
+Most of my friends, particularly the ones that felt the most secure
+00:01:22.000 --> 00:01:24.000
+in their financial careers,
+
+00:01:24.000 --> 00:01:28.000
+found themselves packing up their cubicles, out of work.
+
+00:01:28.000 --> 00:01:31.000
+Some of us wondered whether the economy would recover at all
+
+00:01:31.000 --> 00:01:36.000
+or whether we were in store for another decade-long Great Depression.
+
+00:01:36.000 --> 00:01:40.000
+But amidst the uncertainty,
+
+00:01:40.000 --> 00:01:41.000
+the pessimism,
+
+00:01:41.000 --> 00:01:44.000
+the malaise really, of that time,
+
+00:01:44.000 --> 00:01:47.000
+some of us found a source of optimism.
+
+00:01:47.000 --> 00:01:49.000
+The iPhone,
+
+00:01:49.000 --> 00:01:50.000
+and in particular, the App Store,
+
+00:01:50.000 --> 00:01:55.000
+came out that very same year, 2008.
+
+00:01:55.000 --> 00:01:57.000
+I still remember when the SDK,
+
+00:01:57.000 --> 00:02:01.000
+which was the instruction manual for how to build iPhone apps,
+
+00:02:01.000 --> 00:02:02.000
+was released.
+
+00:02:02.000 --> 00:02:04.000
+I was at my parents’ house,
+
+00:02:04.000 --> 00:02:07.000
+and I was up all night reading it, learning,
+
+00:02:07.000 --> 00:02:09.000
+trying to understand.
+
+00:02:09.000 --> 00:02:13.000
+I saw an opportunity for a new level playing field.
+
+00:02:13.000 --> 00:02:15.000
+And if you think about it,
+
+00:02:15.000 --> 00:02:18.000
+pretty much everything I've done since then,
+
+00:02:18.000 --> 00:02:21.000
+the company that I created,
+
+00:02:21.000 --> 00:02:24.000
+my professional career since that point
+
+00:02:24.000 --> 00:02:29.000
+was a product, both of the economic malaise
+
+00:02:29.000 --> 00:02:34.000
+but the technological optimism of the time as well.
+
+00:02:34.000 --> 00:02:36.000
+But times have changed.
+
+00:02:36.000 --> 00:02:40.000
+If the questions I'm hearing on the podcast circuit are any indication,
+
+00:02:40.000 --> 00:02:44.000
+the average 20-year-old today also has quite a bit of fear.
+
+00:02:44.000 --> 00:02:45.000
+But this time,
+
+00:02:45.000 --> 00:02:50.000
+emerging technology is not the antidote to that fear.
+
+00:02:50.000 --> 00:02:52.000
+It's the source.
+
+00:02:52.000 --> 00:02:54.000
+And they’re asking themselves:
+
+00:02:54.000 --> 00:02:58.000
+Will that career I’m looking at even be around in 10 years?
+
+00:02:58.000 --> 00:03:01.000
+Will humans still be writing computer software?
+
+00:03:01.000 --> 00:03:04.000
+Will we even be writing books?
+
+00:03:04.000 --> 00:03:09.000
+And I think one reason why it feels different this time is because AI,
+
+00:03:09.000 --> 00:03:10.000
+unlike the iPhone,
+
+00:03:10.000 --> 00:03:13.000
+is the first tool that we've built
+
+00:03:13.000 --> 00:03:15.000
+that's capable of leaving the toolbox,
+
+00:03:15.000 --> 00:03:18.000
+and we don't yet know its limits.
+
+00:03:18.000 --> 00:03:20.000
+A few years ago,
+
+00:03:20.000 --> 00:03:22.000
+I founded another company
+
+00:03:22.000 --> 00:03:26.000
+with the mission to build mathematical superintelligence.
+
+00:03:26.000 --> 00:03:29.000
+That's an artificial intelligence that can reason
+
+00:03:29.000 --> 00:03:32.000
+and solve problems better than any mathematician.
+
+00:03:32.000 --> 00:03:33.000
+You know, when I grew up,
+
+00:03:33.000 --> 00:03:35.000
+I always thought of mathematics
+
+00:03:35.000 --> 00:03:39.000
+as the pinnacle of human intellectual activity.
+
+00:03:39.000 --> 00:03:41.000
+If you could solve math problems,
+
+00:03:41.000 --> 00:03:43.000
+you could do pretty much anything.
+
+00:03:43.000 --> 00:03:49.000
+So a superhuman AI at mathematics
+
+00:03:49.000 --> 00:03:52.000
+could potentially be superhuman at everything.
+
+00:03:52.000 --> 00:03:54.000
+And that's a bit of a scary thought.
+
+00:03:54.000 --> 00:03:56.000
+So when you think about that,
+
+00:03:56.000 --> 00:03:59.000
+and I combine that with my day job,
+
+00:03:59.000 --> 00:04:03.000
+which is running a global financial services platform,
+
+00:04:03.000 --> 00:04:05.000
+it's led to me spending a lot of time
+
+00:04:05.000 --> 00:04:09.000
+pondering one very important question:
+
+00:04:09.000 --> 00:04:11.000
+What do we do in a world
+
+00:04:11.000 --> 00:04:18.000
+where the vast majority of today's jobs are gone?
+
+00:04:18.000 --> 00:04:22.000
+And I want to analyze this question rationally,
+
+00:04:22.000 --> 00:04:25.000
+without fear and hyperbole.
+
+00:04:25.000 --> 00:04:27.000
+One way to do it is to look back through history
+
+00:04:27.000 --> 00:04:29.000
+and see if there's been a time
+
+00:04:29.000 --> 00:04:32.000
+where we've faced this type of job disruption before,
+
+00:04:32.000 --> 00:04:34.000
+at anything near these levels,
+
+00:04:34.000 --> 00:04:38.000
+and how we as humans have navigated it.
+
+00:04:38.000 --> 00:04:41.000
+I should say one thing.
+
+00:04:41.000 --> 00:04:44.000
+I'm a technologist, not a historian.
+
+00:04:44.000 --> 00:04:47.000
+So with that caveat, let's go back in time
+
+00:04:47.000 --> 00:04:52.000
+to a world a 20-year-old would have known very long ago.
+
+00:04:52.000 --> 00:04:56.000
+Tens of thousands of years ago, to be more precise.
+
+00:04:56.000 --> 00:04:58.000
+Now as you can tell,
+
+00:04:58.000 --> 00:05:01.000
+the main occupations of this time,
+
+00:05:01.000 --> 00:05:03.000
+the Paleolithic era,
+
+00:05:03.000 --> 00:05:04.000
+are largely gone.
+
+00:05:04.000 --> 00:05:08.000
+Hunters, gatherers, toolmakers.
+
+00:05:08.000 --> 00:05:11.000
+But they didn't disappear overnight.
+
+00:05:11.000 --> 00:05:16.000
+Instead, they were subdivided into lots of other, more specialized jobs.
+
+00:05:16.000 --> 00:05:20.000
+So why don’t we move forward,
+
+00:05:20.000 --> 00:05:22.000
+to the Neolithic era.
+
+00:05:22.000 --> 00:05:26.000
+Now here, humans have mastered a few new things:
+
+00:05:26.000 --> 00:05:29.000
+farming, keeping livestock.
+
+00:05:29.000 --> 00:05:31.000
+And I'm going to zoom through this,
+
+00:05:31.000 --> 00:05:33.000
+but this was a big transformation.
+
+00:05:33.000 --> 00:05:36.000
+Actually, the invention of these things
+
+00:05:36.000 --> 00:05:39.000
+allowed us to spend more time doing what we consider creative work
+
+00:05:39.000 --> 00:05:43.000
+and less time on pure survival and subsistence.
+
+00:05:43.000 --> 00:05:45.000
+And this opened up a lot of new jobs.
+
+00:05:45.000 --> 00:05:47.000
+You had artisans like weavers,
+
+00:05:47.000 --> 00:05:52.000
+you had farmers, of course, potters, construction laborers.
+
+00:05:52.000 --> 00:05:58.000
+And these jobs, too, largely all gone.
+
+00:05:58.000 --> 00:06:01.000
+So in the US today, we should say,
+
+00:06:01.000 --> 00:06:05.000
+farmers make up less than two percent of the workforce.
+
+00:06:05.000 --> 00:06:08.000
+Let's move ahead through the changing jobs
+
+00:06:08.000 --> 00:06:11.000
+of the Bronze Age,
+
+00:06:11.000 --> 00:06:14.000
+the Iron Age.
+
+00:06:14.000 --> 00:06:18.000
+One of my favorites, the Dark Ages.
+
+00:06:18.000 --> 00:06:21.000
+Here we've got the Renaissance
+
+00:06:21.000 --> 00:06:23.000
+and the Age of Exploration.
+
+00:06:23.000 --> 00:06:25.000
+Too many jobs to count,
+
+00:06:25.000 --> 00:06:27.000
+a lot of them are gone.
+
+00:06:27.000 --> 00:06:31.000
+Now, any blacksmiths or explorers in this room?
+
+00:06:31.000 --> 00:06:32.000
+(Laughter)
+
+00:06:32.000 --> 00:06:34.000
+I didn't think so.
+
+00:06:34.000 --> 00:06:36.000
+I would have loved to be an explorer.
+
+00:06:36.000 --> 00:06:39.000
+How cool of a job would that be?
+
+00:06:39.000 --> 00:06:42.000
+It might come back, with space exploration.
+
+00:06:42.000 --> 00:06:46.000
+My great grandfather was a farmer
+
+00:06:46.000 --> 00:06:49.000
+in a village near Stara Zagora, Bulgaria.
+
+00:06:49.000 --> 00:06:50.000
+Now legend has it
+
+00:06:50.000 --> 00:06:54.000
+he was the first person in his village to see an automobile.
+
+00:06:54.000 --> 00:06:57.000
+And when he saw it, he ran back into the village and said,
+
+00:06:57.000 --> 00:06:59.000
+"There's a dragon out in the fields."
+
+00:06:59.000 --> 00:07:00.000
+(Laughter)
+
+00:07:00.000 --> 00:07:02.000
+His son, my grandfather,
+
+00:07:02.000 --> 00:07:06.000
+was also a farmer that didn't venture too far from the village.
+
+00:07:06.000 --> 00:07:09.000
+His son, my father,
+
+00:07:09.000 --> 00:07:12.000
+was the first in his family to go to the big city,
+
+00:07:12.000 --> 00:07:14.000
+Varna, Bulgaria, on the Black Sea coast,
+
+00:07:14.000 --> 00:07:16.000
+where I was also born.
+
+00:07:16.000 --> 00:07:19.000
+There, he became a professor of tourism,
+
+00:07:19.000 --> 00:07:21.000
+which was certainly a job that my grandfather
+
+00:07:21.000 --> 00:07:25.000
+and great grandfather never imagined.
+
+00:07:25.000 --> 00:07:26.000
+If you think about it,
+
+00:07:26.000 --> 00:07:30.000
+most of our last names are from jobs
+
+00:07:30.000 --> 00:07:32.000
+that our families no longer do.
+
+00:07:32.000 --> 00:07:36.000
+Potter, Butler, Butcher,
+
+00:07:36.000 --> 00:07:39.000
+even the most common, Smith.
+
+00:07:39.000 --> 00:07:43.000
+Any Fletchers in the audience?
+
+00:07:43.000 --> 00:07:45.000
+Anyone know what a fletcher is?
+
+00:07:45.000 --> 00:07:48.000
+I was going over my talk this weekend and my son said,
+
+00:07:48.000 --> 00:07:50.000
+"I know what a fletcher is, dad."
+
+00:07:50.000 --> 00:07:51.000
+He plays Minecraft.
+
+00:07:51.000 --> 00:07:54.000
+(Laughter)
+
+00:07:54.000 --> 00:07:56.000
+Everything old is new again, right?
+
+00:07:56.000 --> 00:07:59.000
+A fletcher is someone that makes and sells arrows.
+
+00:07:59.000 --> 00:08:01.000
+So if you know someone with that last name,
+
+00:08:01.000 --> 00:08:04.000
+their relatives were arms dealers.
+
+00:08:04.000 --> 00:08:06.000
+(Laughter)
+
+00:08:06.000 --> 00:08:09.000
+Now my point in all of this is
+
+00:08:09.000 --> 00:08:14.000
+you can probably take any prediction that you see in the media
+
+00:08:14.000 --> 00:08:16.000
+of job disruption
+
+00:08:16.000 --> 00:08:18.000
+and, in the fullness of time,
+
+00:08:18.000 --> 00:08:21.000
+at some point, even that will be an underestimate.
+
+00:08:21.000 --> 00:08:24.000
+Even that will be conservative.
+
+00:08:24.000 --> 00:08:29.000
+And what we find is that job disruption is then an essential quality
+
+00:08:29.000 --> 00:08:31.000
+of human evolution.
+
+00:08:31.000 --> 00:08:33.000
+We want work to disappear
+
+00:08:33.000 --> 00:08:35.000
+because it means that we're doing our jobs as humans,
+
+00:08:35.000 --> 00:08:38.000
+making our lives better and easier.
+
+00:08:38.000 --> 00:08:40.000
+And when it comes to labor,
+
+00:08:40.000 --> 00:08:44.000
+we yearn to increase dollars earned per hour worked.
+
+00:08:44.000 --> 00:08:47.000
+And this creates the market for the ever improving set of innovations
+
+00:08:47.000 --> 00:08:50.000
+that save us time and money.
+
+00:08:50.000 --> 00:08:52.000
+So with AI,
+
+00:08:52.000 --> 00:08:57.000
+maybe it’s not the job disruption itself that makes us so nervous
+
+00:08:57.000 --> 00:09:00.000
+but the speed with which it's happening
+
+00:09:00.000 --> 00:09:01.000
+and the acceleration.
+
+00:09:01.000 --> 00:09:04.000
+Maybe that's what makes us nervous.
+
+00:09:04.000 --> 00:09:06.000
+So why don't we accelerate?
+
+00:09:06.000 --> 00:09:10.000
+We’re going to go right through the Industrial Revolution
+
+00:09:10.000 --> 00:09:13.000
+into the modern era.
+
+00:09:13.000 --> 00:09:19.000
+So in the 20th century, a young person,
+
+00:09:19.000 --> 00:09:22.000
+in the wake of companies expanding and automating,
+
+00:09:22.000 --> 00:09:24.000
+there was a lot of change,
+
+00:09:24.000 --> 00:09:27.000
+would have found an entirely new menu of jobs
+
+00:09:27.000 --> 00:09:29.000
+that their parents never had access to.
+
+00:09:29.000 --> 00:09:31.000
+So instead of working in a factory,
+
+00:09:31.000 --> 00:09:36.000
+they would have had the selection of a wide assortment of new office jobs.
+
+00:09:36.000 --> 00:09:39.000
+And some of the parents were probably thinking,
+
+00:09:39.000 --> 00:09:40.000
+"You sit in a chair all day.
+
+00:09:40.000 --> 00:09:43.000
+That's not real work."
+
+00:09:43.000 --> 00:09:48.000
+Now let’s go through the Internet Era.
+
+00:09:48.000 --> 00:09:52.000
+OK, most of us have lived through at least a portion of this,
+
+00:09:52.000 --> 00:09:56.000
+and we see all around us jobs that didn't exist before.
+
+00:09:56.000 --> 00:09:58.000
+Some of us are probably in them.
+
+00:09:58.000 --> 00:09:59.000
+Maybe most of us.
+
+00:09:59.000 --> 00:10:01.000
+I know I am.
+
+00:10:01.000 --> 00:10:05.000
+So where does all this leave our 20-year-old
+
+00:10:05.000 --> 00:10:07.000
+at the dawn of the AI era?
+
+00:10:07.000 --> 00:10:12.000
+One feature that we found is recurrent throughout generations
+
+00:10:12.000 --> 00:10:14.000
+is this feeling of exceptionalism.
+
+00:10:14.000 --> 00:10:17.000
+We'd like to think that somehow
+
+00:10:17.000 --> 00:10:19.000
+we're at a discontinuity
+
+00:10:19.000 --> 00:10:21.000
+where history ends
+
+00:10:21.000 --> 00:10:24.000
+and we're in a new world with no precedent.
+
+00:10:24.000 --> 00:10:26.000
+And maybe it's true this time,
+
+00:10:26.000 --> 00:10:32.000
+we really don't know if we're building a super assistant or an apex predator.
+
+00:10:32.000 --> 00:10:34.000
+We don't.
+
+00:10:34.000 --> 00:10:41.000
+And certainly all change and disruption brings with it a painful transition.
+
+00:10:41.000 --> 00:10:43.000
+Jobs will disappear.
+
+00:10:43.000 --> 00:10:47.000
+Perhaps they'll disappear at an accelerating rate.
+
+00:10:47.000 --> 00:10:48.000
+But at the same time,
+
+00:10:48.000 --> 00:10:53.000
+what we've gone through here is tens of thousands of years of human history.
+
+00:10:53.000 --> 00:10:58.000
+And we see one undeniable trend.
+
+00:10:58.000 --> 00:11:02.000
+There's going to be new jobs and lots and lots of them.
+
+00:11:02.000 --> 00:11:06.000
+AI researchers talk about this idea of a singularity,
+
+00:11:06.000 --> 00:11:08.000
+an intelligence explosion.
+
+00:11:08.000 --> 00:11:10.000
+But what we see in the data
+
+00:11:10.000 --> 00:11:15.000
+is that we're also on a curve of rapidly accelerating job creation,
+
+00:11:15.000 --> 00:11:18.000
+which I like to call the “job singularity,”
+
+00:11:18.000 --> 00:11:22.000
+a Cambrian explosion of not just new jobs
+
+00:11:22.000 --> 00:11:27.000
+but new job families across every imaginable field.
+
+00:11:27.000 --> 00:11:31.000
+Where the internet gave people worldwide reach,
+
+00:11:31.000 --> 00:11:34.000
+AI gives them a world-class staff.
+
+00:11:34.000 --> 00:11:39.000
+And so, if you look at this cloud of jobs,
+
+00:11:39.000 --> 00:11:44.000
+certainly there's going to be some jobs that we can't predict yet.
+
+00:11:44.000 --> 00:11:48.000
+But I think we can make some predictions.
+
+00:11:48.000 --> 00:11:52.000
+There's going to be a flurry of new entrepreneurial activity
+
+00:11:52.000 --> 00:11:55.000
+with micro-corporations, solo institutions
+
+00:11:55.000 --> 00:11:57.000
+and single-person unicorns,
+
+00:11:57.000 --> 00:12:00.000
+which, by the way, I don't think we're very far from.
+
+00:12:00.000 --> 00:12:04.000
+Another defining feature of this job singularity,
+
+00:12:04.000 --> 00:12:08.000
+is that when you look into the future,
+
+00:12:08.000 --> 00:12:10.000
+the jobs will not look like real work.
+
+00:12:10.000 --> 00:12:12.000
+Much like to our predecessors,
+
+00:12:12.000 --> 00:12:16.000
+our current jobs would have looked like leisure.
+
+00:12:16.000 --> 00:12:20.000
+We have people getting paid to play video games,
+
+00:12:20.000 --> 00:12:22.000
+eat at restaurants,
+
+00:12:22.000 --> 00:12:23.000
+travel
+
+00:12:23.000 --> 00:12:26.000
+and talk to their friends on video.
+
+00:12:26.000 --> 00:12:29.000
+Those last people we call podcast bros.
+
+00:12:29.000 --> 00:12:31.000
+(Laughter)
+
+00:12:31.000 --> 00:12:34.000
+And we take our jobs very seriously.
+
+00:12:34.000 --> 00:12:37.000
+Those of us that do well certainly wouldn't say it's easy,
+
+00:12:37.000 --> 00:12:40.000
+but if you took someone from the 20th century
+
+00:12:40.000 --> 00:12:44.000
+when people first started contemplating these problems
+
+00:12:44.000 --> 00:12:47.000
+and they could peek into our world today,
+
+00:12:47.000 --> 00:12:51.000
+they would think that all of the predictions
+
+00:12:51.000 --> 00:12:55.000
+around "technological unemployment" came true.
+
+00:12:55.000 --> 00:12:58.000
+They'd say, we don't have any more jobs,
+
+00:12:58.000 --> 00:13:05.000
+and I bet that we would feel the same about our descendants in the future.
+
+00:13:05.000 --> 00:13:06.000
+So now what?
+
+00:13:06.000 --> 00:13:10.000
+We've shown that there's going to be lots of jobs to choose from.
+
+00:13:10.000 --> 00:13:13.000
+Some would argue too many,
+
+00:13:13.000 --> 00:13:14.000
+and that the jobs,
+
+00:13:14.000 --> 00:13:17.000
+along with the flurry of new entrepreneurial activity,
+
+00:13:17.000 --> 00:13:20.000
+will likely look like leisure to us,
+
+00:13:20.000 --> 00:13:23.000
+much like our jobs did to our ancestors.
+
+00:13:23.000 --> 00:13:26.000
+And I can tell you with near certainty
+
+00:13:26.000 --> 00:13:30.000
+that a humanity that's capable of building a superintelligent AI
+
+00:13:30.000 --> 00:13:33.000
+also has the creativity
+
+00:13:33.000 --> 00:13:39.000
+to navigate through this potential job doom-and-gloom scenario.
+
+00:13:39.000 --> 00:13:41.000
+Although we'll never stop worrying about it,
+
+00:13:41.000 --> 00:13:43.000
+we'll never stop worrying about it,
+
+00:13:43.000 --> 00:13:46.000
+because being hyper vigilant
+
+00:13:46.000 --> 00:13:49.000
+about threats to our survival
+
+00:13:49.000 --> 00:13:52.000
+is a key part of our survival mechanism.
+
+00:13:52.000 --> 00:13:54.000
+Also a key part of evolution,
+
+00:13:54.000 --> 00:13:57.000
+what makes us human.
+
+00:13:57.000 --> 00:14:02.000
+And although it'll take a lot of time
+
+00:14:02.000 --> 00:14:07.000
+to go into what kind of jobs are future-proofed,
+
+00:14:07.000 --> 00:14:09.000
+I can tell you that you shouldn't take predictions
+
+00:14:09.000 --> 00:14:11.000
+about future job disruption
+
+00:14:11.000 --> 00:14:15.000
+to keep you from doing something you feel very passionately about.
+
+00:14:15.000 --> 00:14:19.000
+You know, when I was a kid, in the '90s,
+
+00:14:19.000 --> 00:14:23.000
+teachers discouraged me from becoming a computer programmer.
+
+00:14:23.000 --> 00:14:25.000
+I don't know if many else heard this,
+
+00:14:25.000 --> 00:14:28.000
+but back then it was a common thought
+
+00:14:28.000 --> 00:14:32.000
+that all those jobs would be shipped off to China.
+
+00:14:32.000 --> 00:14:33.000
+Around the same time,
+
+00:14:33.000 --> 00:14:36.000
+If you guys remember, 1997,
+
+00:14:36.000 --> 00:14:40.000
+Deep Blue beat Garry Kasparov in chess.
+
+00:14:40.000 --> 00:14:42.000
+That was the first time an AI succeeded
+
+00:14:42.000 --> 00:14:46.000
+in what was considered a solely human intellectual affair.
+
+00:14:46.000 --> 00:14:49.000
+But now the chess industry is booming, bigger than ever.
+
+00:14:49.000 --> 00:14:52.000
+So even where it seems obvious,
+
+00:14:52.000 --> 00:14:57.000
+sometimes our predictions of the future end up being completely off.
+
+00:14:57.000 --> 00:15:01.000
+Humanity has always excelled at providing itself
+
+00:15:01.000 --> 00:15:03.000
+with meaning and purpose,
+
+00:15:03.000 --> 00:15:06.000
+even in the darkest and most uncertain of times.
+
+00:15:06.000 --> 00:15:08.000
+So if I had to guess,
+
+00:15:08.000 --> 00:15:12.000
+I feel very, very confident that the 20-year-olds of the future,
+
+00:15:12.000 --> 00:15:15.000
+perhaps in collaboration with AI,
+
+00:15:15.000 --> 00:15:17.000
+will continue to build new things
+
+00:15:17.000 --> 00:15:22.000
+which simultaneously, we're going to be scared of,
+
+00:15:22.000 --> 00:15:24.000
+but also excited by.
+
+00:15:24.000 --> 00:15:26.000
+Thank you for considering these ideas.
+
+00:15:26.000 --> 00:15:28.000
+(Applause)
