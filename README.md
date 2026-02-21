@@ -1,76 +1,74 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/ite7VP7n)
-[![Open in Codespaces](https://classroom.github.com/assets/launch-codespace-2972f46106e565e64193e422d61a12cf1da4916b45550586e14ef0a7c637dd04.svg)](https://classroom.github.com/open-in-codespaces?assignment_repo_id=22681931)
-# StoryCast Microsite Project
+# StoryCast
 
-## Project Overview
-You will design and build a 3-page accessible microsite called StoryCast. The microsite will showcase audio and video storytelling in a semantically correct, research-driven design. The project emphasizes accessibility, semantic HTML, advanced CSS with Sass, and user-centered design practices.
-
-You are required to:
-- Apply semantic HTML5 for structure and meaning.
-- Use Sass for styling.
-- Create responsive layouts with CSS Grid and Flexbox, including at least one container-queried component.
-- Ensure the site is accessible (WCAG AA standard), with transcripts, captions, or ARIA support where needed.
-- Provide a thoughtful information architecture and user journey before coding.
-- Ship without frameworks (Vanilla HTML, Sass/CSS, and JS if needed).
+StoryCast is an accessible microsite for audio and video storytelling. It’s built with semantic HTML, Sass, and no frameworks—just vanilla CSS and a bit of JS if needed. The site is designed so everyone can use it: captions and transcripts are provided, keyboard navigation works, and contrast and focus states meet WCAG 2.1 AA.
 
 ---
 
-## Deliverables
+## Project structure
 
-### 1. Research & Planning
-   **Information Architecture (IA):**
-   - Sitemap (showing 3 pages and how they connect).
+```
+/
+├── index.html              # Home: intro + featured story cards (6 stories)
+├── about.html              # About / Access: mission, accessibility, how to use
+├── stories.html            # Stories hub: Story 1 with “Watch related stories” column
+├── story/
+│   ├── story-1.html        # Video story (e.g. AI / Vlad Tenev)
+│   ├── story-2.html … story-6.html   # Other stories (video or audio-only)
+├── sass/
+│   ├── main.scss           # Entry point; @use partials and base styles
+│   ├── _colors.scss        # Color tokens (brand, text, bg, focus)
+│   ├── _typography.scss    # Font family, sizes, weights, line-height
+│   ├── _spacing.scss       # Spacing scale + container width
+│   ├── _layout.scss        # Header, nav, main, story-page layout, intro, grid, footer
+│   └── _components.scss    # Cards, video/audio blocks, transcript, about page
+├── css/
+│   └── main.css            # Compiled from Sass (do not edit by hand)
+├── assets/
+│   ├── media/              # Videos, audio, thumbnails, speaker images
+│   └── transcripts/        # WebVTT captions (.vtt) and transcript text
+└── README.md               # This file
+```
 
-   **User Journey Map:**
-   - Using FigJam, map the journey of a Visually Impaired User and a General User.
-   - Show the steps each persona takes to achieve their goal on your site.
-
-   ** High-fidelity mockups:**
-   - Digital mockups of the 3 pages showing content layout using Figma.
-
-
-### 2. Design & Development
-   **HTML Structure:**
-   - Semantic elements (`<header>`, `<main>`, `<article>`, `<section>`, `<figure>`, `<nav>`, etc.).
-   - Accessible media (`<video>`, `<audio>`, `<track>` for captions, `<figcaption>` for descriptions).
-
-   **Styling with Sass:**
-   - Use Sass partials and tokens (`_colors.scss`, `_typography.scss`, `_spacing.scss`).
-   - Deliver a responsive design with Grid + Flexbox.
-   - Include container queries that adapt to component layouts (e.g., a media card that changes when its container shrinks).
-
-   **Accessibility Considerations:**
-   - Provide transcripts or captions for all audio/video.
-   - Ensure contrast ratios meet WCAG 2.1 AA.
-   - Include keyboard navigation support and visible focus states.
-   - Use ARIA attributes where semantic HTML alone is insufficient.
-
-
-### 3. Pages Required
-   - **Home Page** – Introduces StoryCast, highlights featured audio/video stories, provides clear navigation.
-   - **Story Page (Detail)** – Dedicated page for a single story with embedded media, transcript, and related stories.
-   - **About / Access Page** – Explains the mission of StoryCast, accessibility features, and how users can engage with content.
+**Pages:** Home (`index.html`), About (`about.html`), Stories hub (`stories.html`), and one story page per story (`story/story-1.html` … `story-6.html`). The Stories page shows the first story plus a “Watch related stories” column that hides when you open the transcript.
 
 ---
 
-## Submission Package
+## How we met the accessibility requirements
 
-   **Research Document (PDF)**
-   - Sitemap (Diagram)
-   - User journey (Link)
-   - High-fidelity mockups (Link)
+We aimed for WCAG 2.1 AA and keyboard/screen-reader usability. Here’s what’s in place:
 
-   **Code Repository (GitHub)**
-   - `/index.html`, `/story.html`, `/about.html`
-   - `/sass` folder with partials, tokens, and `main.scss`
-   - `/css` compiled styles
-   - `/assets` for media & transcripts
-   - Documentation pdf file
+- **Semantic HTML** — Each page uses `<header>`, `<main>`, `<nav>`, `<article>`, `<section>`, `<figure>`, `<figcaption>`, and `<aside>` where they fit. Headings follow a clear hierarchy (one `<h1>` per page, then `<h2>` for sections). Story cards are `<article>` with a list role so structure makes sense to assistive tech.
 
-   **README.md**
-   - Overview of project structure
-   - Accessibility checklist (how you met requirements)
-   - Instructions for running locally
+- **Media** — Video stories use `<video>` with `<track kind="captions">` (WebVTT). Audio-only stories use `<audio>` only. Every story has a full transcript on the page (in the DOM), so screen readers can read it. `<figcaption>` and `aria-label` describe the media where helpful.
 
-   **Tools:**  
-   - No frameworks (just HTML, Sass, vanilla CSS/JS if necessary).
+- **Keyboard** — You can reach every link and control with Tab. There are no keyboard traps. “Read transcript” / “Hide transcript” work via links and `#transcript` so they’re keyboard and screen-reader friendly.
+
+- **Focus** — Focused elements get a visible 2px outline (brand color). The skip link (“Skip to main content”) is hidden until it receives focus, so keyboard users can jump straight to the main content.
+
+- **Contrast** — Text and interactive elements use the Sass color tokens. We kept contrast in mind (e.g. dark text on white, brand red on white) so it meets WCAG 2.1 AA.
+
+- **ARIA** — We use `aria-label` on the main nav, `aria-labelledby` to tie sections to their headings, and `role` where it clarifies (e.g. `role="list"` / `role="listitem"`). 
+
+So in short: captions/transcripts for media, keyboard support, visible focus, semantic structure, and contrast are all covered so the site aligns with the project’s accessibility goals.
+
+---
+
+## Running the site locally
+
+1. **Clone or download** the repo and open the folder.
+
+2. **View in a browser**  
+   Open `index.html` in your browser (double-click or “Open with” your browser). All paths are relative, so you don’t need a server. From the home page you can go to About, Stories, or any story.
+
+3. **Recompile Sass after editing styles**  
+   From the project root run:
+   ```bash
+   sass sass/main.scss css/main.css
+   ```
+   If `sass` isn’t installed globally, use:
+   ```bash
+   npx sass sass/main.scss css/main.css
+   ```
+   If you delete `css/main.css`, running the same command will generate it again from the Sass source. Don’t edit `main.css` by hand—it gets overwritten when you compile. 
+
+**StoryCast**
