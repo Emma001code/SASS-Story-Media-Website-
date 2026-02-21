@@ -8,33 +8,36 @@
 @use "layout";
 @use "components";
 
-// Base resets / defaults (minimal)
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
+@layer reset, base, layout, components;
+
+@layer reset {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
 }
 
-html {
-  scroll-padding-top: 2rem;
-}
+@layer base {
+  html {
+    scroll-padding-top: 2rem;
+  }
 
-body {
-  margin: 0;
-  font-family: typography.$font-family-sans;
-  font-size: typography.$font-size-base;
-  line-height: typography.$line-height-normal;
-  color: colors.$color-text;
-  background: colors.$color-bg;
-}
+  body {
+    margin: 0;
+    font-family: typography.$font-family-sans;
+    font-size: typography.$font-size-base;
+    line-height: typography.$line-height-normal;
+    color: colors.$color-text;
+    background: colors.$color-bg;
+  }
 
-// Ensure focus is visible (WCAG)
-:focus-visible {
-  outline: 2px solid colors.$color-focus-ring;
-  outline-offset: colors.$color-focus-ring-offset;
-}
+  :focus-visible {
+    outline: 2px solid colors.$color-focus-ring;
+    outline-offset: colors.$color-focus-ring-offset;
+  }
 
-// Remove default outline only when :focus-visible handles it
-:focus:not(:focus-visible) {
-  outline: none;
+  :focus:not(:focus-visible) {
+    outline: none;
+  }
 }

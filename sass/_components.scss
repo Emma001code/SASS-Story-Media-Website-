@@ -5,8 +5,9 @@
 @use "typography" as t;
 @use "spacing" as s;
 
-// Story card: thumbnail on top, topic + speaker below (no overlay)
-.story-card-container {
+@layer components {
+  // Story card: thumbnail on top, topic + speaker below (no overlay)
+  .story-card-container {
   container-type: inline-size;
   container-name: story-card;
 }
@@ -592,4 +593,5 @@ kbd {
 
 .about-section__list li {
   margin-bottom: s.$space-2;
+}
 }

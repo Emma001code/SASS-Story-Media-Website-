@@ -5,8 +5,9 @@
 @use "typography" as t;
 @use "spacing" as s;
 
-// Visually hidden but available to screen readers
-.visually-hidden {
+@layer layout {
+  // Visually hidden but available to screen readers
+  .visually-hidden {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -318,4 +319,5 @@
     outline: 2px solid c.$color-focus-ring;
     outline-offset: c.$color-focus-ring-offset;
   }
+}
 }
