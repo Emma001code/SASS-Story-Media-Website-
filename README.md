@@ -58,7 +58,7 @@ So in short: captions/transcripts for media, keyboard support, visible focus, se
 1. **Clone or download** the repo and open the folder.
 
 2. **View in a browser**  
-   Open `index.html` in your browser (double-click or “Open with” your browser). All paths are relative, so you don’t need a server. From the home page you can go to About, Stories, or any story.
+   Open `index.html` in your browser using your live server(Download live server extension if you dont have via VScode), From the home page you can go to About, Stories, or any story.
 
 3. **Recompile Sass after editing styles**  
    From the project root run:
