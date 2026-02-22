@@ -47,7 +47,7 @@ We aimed for WCAG 2.1 AA and keyboard/screen-reader usability. Here’s what’s
 
 - **Contrast** — Text and interactive elements use the Sass color tokens. We kept contrast in mind (e.g. dark text on white, brand red on white) so it meets WCAG 2.1 AA.
 
-- **ARIA** — We use `aria-label` on the main nav, `aria-labelledby` to tie sections to their headings, and `role` where it clarifies (e.g. `role="list"` / `role="listitem"`). 
+- **ARIA** — used `aria-label` on the main nav, `aria-labelledby` to tie sections to their headings, and `role` where it clarifies (e.g. `role="list"` / `role="listitem"`). 
 
 So in short: captions/transcripts for media, keyboard support, visible focus, semantic structure, and contrast are all covered so the site aligns with the project’s accessibility goals.
 
@@ -69,6 +69,8 @@ So in short: captions/transcripts for media, keyboard support, visible focus, se
    ```bash
    npx sass sass/main.scss css/main.css
    ```
-   If you delete `css/main.css`, running the same command will generate it again from the Sass source. Don’t edit `main.css` by hand—it gets overwritten when you compile. 
+   If you delete `css/main.css`, running the same command will generate it again from the Sass source. Don’t edit `main.css` by hand—it gets overwritten when you compile.
+   ```
+   All files were stored relatively as expected so you can clone and load the index.html using your live server to view the project.
 
 **StoryCast**
